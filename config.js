@@ -2,7 +2,7 @@
 const CONFIG = {
   // SECTION 1: GENERAL SETTINGS
   general: {
-    recipient: "you",          // her name; use {to} in any message
+    recipient: "noobs",          // her name; use {to} in any message
     sender: "Me",              // your name; use {from} in any message
     envelopeTitle: "For Atilia.",
     envelopeNote: "A little letter before the year begins.",
@@ -30,7 +30,7 @@ const CONFIG = {
     { id: "wish", emoji: "🎆", effect: "confetti", heading: "Happy New Year!", text: ["I hope 2027 brings you happiness and everything you’ve been working towards:)"] },
     { id: "back", heading: "Looking back", text: ["A lot has happened.", "There are things I wish had gone differently, and things I wish I had handled better."] },
     { id: "thanks", heading: "Thank you", text: ["Despite everything, I’m still grateful that I got to know you.", "Thank you for all conversations and random moments."] },
-      { id: "intent", heading: "┌　·⊐ ┌ ∨ ∨　＜  ask form 3?", text: ["I’m not expecting everything to immediately go back to how it was before."] },
+      { id: "intent", heading: "┌　·⊐ ┌ ∨ ∨　＜  ask form 3?", text: ["I’m not expecting everything to immediately go back to how it was before. But I genuinely want to be friend with you again."] },
     { id: "secrets", type: "hidden", heading: "Before you continue…", text: ["I have three little things for you."] },
     { id: "answer", type: "reaction", heading: "One little question", text: ["If you don’t mind: Boleh aku send macam ni lagi?"] },
     { id: "wishes", heading: "Whatever your answer", text: ["I hope 2027 will be a wonderful year for you.", "Take care of yourself, okay?", "Happy New Year, once again."] },
@@ -49,7 +49,7 @@ const CONFIG = {
   ],
   // SECTION 7: FINAL PRANK REVEAL
   reveal: { heading: "JAPP.",
-    text: ["Noob", "Of course you can read everything again."],
+    text: ["Noob", "Boleh je baca lagii"],
     button: "Read again",
     lockedMessage: "takleh baca dah",
     remember: true },          // stays unlocked on her device
